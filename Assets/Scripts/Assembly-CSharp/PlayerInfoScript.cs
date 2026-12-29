@@ -407,20 +407,10 @@ public class PlayerInfoScript : MonoBehaviour
 	{
 		get
 		{
-			return decryptValue(mCoins);
+			return 999999999;
 		}
 		set
 		{
-			value = Math.Max(0, value);
-			int num = decryptValue(mCoins);
-			int num2 = value - num;
-			int num3 = decryptValue(mCoinsAccumulated);
-			if (num2 > 0)
-			{
-				num3 += num2;
-				mCoinsAccumulated = encryptValue(num3);
-			}
-			mCoins = encryptValue(value);
 		}
 	}
 
@@ -428,19 +418,10 @@ public class PlayerInfoScript : MonoBehaviour
 	{
 		get
 		{
-			return decryptValue(mGemStr);
+			return 999999999;
 		}
 		set
 		{
-			int num = decryptValue(mGemStr);
-			int num2 = value - num;
-			int num3 = decryptValue(mGemsAccumulated);
-			if (num2 > 0)
-			{
-				num3 += num2;
-				mGemsAccumulated = encryptValue(num3);
-			}
-			mGemStr = encryptValue(value);
 		}
 	}
 
